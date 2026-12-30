@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GIFTI xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:noNamespaceSchemaLocation="http://brainvis.wustl.edu/caret6/xml_schemas/GIFTI_Caret.xsd"
+       Version="1"
+       NumberOfDataArrays="1">
+   <MetaData>
+      <MD>
+         <Name><![CDATA[AnatomicalStructurePrimary]]></Name>
+         <Value><![CDATA[Invalid]]></Value>
+      </MD>
+      <MD>
+         <Name><![CDATA[ParentProvenance]]></Name>
+         <Value><![CDATA[/data_/mica1/01_programs/micapipe-v0.2.0/surfaces/fsLR-5k.R.sphere.surf.gii:
+wb_command -surface-flip-lr /data/mica3/BIDS_MICs/conte69-10k/surface/5k.L.sphere.surf.gii 5k.R.sphere.surf.gii
+
+/data_/mica1/01_programs/micapipe-v0.2.0/surfaces/fsLR-5k.R.surf.gii:
+/data/mica1/01_programs/workbench-1.4.2/bin_linux64/../exe_linux64/wb_command -surface-resample fsLR-32k.R.surf.gii fsLR-32k.R.sphere.reg.surf.gii /data/mica3/BIDS_MICs/fsLR_5k/surface/deformed_fsLR_5k.R.sphere.surf.gii BARYCENTRIC fsLR-5k.R.surf.gii
+
+]]></Value>
+      </MD>
+      <MD>
+         <Name><![CDATA[ProgramProvenance]]></Name>
+         <Value><![CDATA[Connectome Workbench
+Type: Command Line Application
+Version: 1.4.2
+Qt Compiled Version: 5.7.0
+Qt Runtime Version: 5.7.0
+Commit: 092b7f2f7dfab0f9ea7cbb6c1db2e5dffd2c1045
+Commit Date: 2020-01-07 17:24:23 -0600
+Compiled with OpenMP: YES
+Compiler: g++ (/home/caret/gcc/install/gcc-4.8.5/bin)
+Compiler Version: 4.8.5
+Compiled Debug: NO
+Operating System: Linux
+]]></Value>
+      </MD>
+      <MD>
+         <Name><![CDATA[Provenance]]></Name>
+         <Value><![CDATA[/data/mica1/01_programs/workbench-1.4.2/bin_linux64/../exe_linux64/wb_command -metric-resample fsLR-32k.R_mesulam.shape.gii /data_/mica1/01_programs/micapipe-v0.2.0/surfaces/fsLR-32k.R.sphere.surf.gii /data_/mica1/01_programs/micapipe-v0.2.0/surfaces/fsLR-5k.R.sphere.surf.gii ADAP_BARY_AREA fsLR-5k.R_mesulam.shape.gii -area-surfs /data_/mica1/01_programs/micapipe-v0.2.0/surfaces/fsLR-32k.R.surf.gii /data_/mica1/01_programs/micapipe-v0.2.0/surfaces/fsLR-5k.R.surf.gii]]></Value>
+      </MD>
+      <MD>
+         <Name><![CDATA[WorkingDirectory]]></Name>
+         <Value><![CDATA[/data_/mica1/01_programs/micapipe-v0.2.0/surfaces]]></Value>
+      </MD>
+   </MetaData>
+   <LabelTable>
+      <Label Key="0" Red="1" Green="1" Blue="1" Alpha="0"><![CDATA[???]]></Label>
+   </LabelTable>
+<DataArray Intent="NIFTI_INTENT_NORMAL"
+           DataType="NIFTI_TYPE_FLOAT32"
+           ArrayIndexingOrder="RowMajorOrder"
+           Dimensionality="1"
+           Dim0="4842"
+           Encoding="GZipBase64Binary"
+           Endian="LittleEndian"
+           ExternalFileName=""
+           ExternalFileOffset="0">
+   <MetaData>
+      <MD>
+         <Name><![CDATA[Name]]></Name>
+         <Value><![CDATA[#1]]></Value>
+      </MD>
+      <MD>
+         <Name><![CDATA[PaletteColorMapping]]></Name>
+         <Value><![CDATA[<PaletteColorMapping Version="1">
+   <ScaleMode>MODE_AUTO_SCALE_ABSOLUTE_PERCENTAGE</ScaleMode>
+   <AutoScalePercentageValues>98.000000 2.000000 2.000000 98.000000</AutoScalePercentageValues>
+   <AutoScaleAbsolutePercentageValues>2.000000 98.000000</AutoScaleAbsolutePercentageValues>
+   <UserScaleValues>-100.000000 0.000000 0.000000 100.000000</UserScaleValues>
+   <PaletteName>ROY-BIG-BL</PaletteName>
+   <InterpolatePalette>true</InterpolatePalette>
+   <InvertPalette>OFF</InvertPalette>
+   <DisplayPositiveData>true</DisplayPositiveData>
+   <DisplayZeroData>false</DisplayZeroData>
+   <DisplayNegativeData>true</DisplayNegativeData>
+   <ThresholdTest>THRESHOLD_TEST_SHOW_OUTSIDE</ThresholdTest>
+   <ThresholdType>THRESHOLD_TYPE_OFF</ThresholdType>
+   <ThresholdFailureInGreen>false</ThresholdFailureInGreen>
+   <ThresholdNormalValues>-1.000000 1.000000</ThresholdNormalValues>
+   <ThresholdMappedValues>-1.000000 1.000000</ThresholdMappedValues>
+   <ThresholdMappedAvgAreaValues>-1.000000 1.000000</ThresholdMappedAvgAreaValues>
+   <ThresholdDataName></ThresholdDataName>
+   <ThresholdRangeMode>PALETTE_THRESHOLD_RANGE_MODE_FILE</ThresholdRangeMode>
+   <ThresholdLowHighLinked>false</ThresholdLowHighLinked>
+   <ThresholdOutlineDrawingMode>OFF</ThresholdOutlineDrawingMode>
+   <ThresholdOutlineDrawingColor>WHITE</ThresholdOutlineDrawingColor>
+   <HistogramRangeMode>PALETTE_HISTOGRAM_RANGE_ALL</HistogramRangeMode>
+   <HistogramBarsVisible>true</HistogramBarsVisible>
+   <HistogramEnvelopeVisible>false</HistogramEnvelopeVisible>
+   <HistogramBarsColor>CUSTOM</HistogramBarsColor>
+   <HistogramEnvelopeColor>RED</HistogramEnvelopeColor>
+   <HistogramEnvelopeLineWidthPercentage>0.5</HistogramEnvelopeLineWidthPercentage>
+   <HistogramNumberOfBuckets>100</HistogramNumberOfBuckets>
+   <NumericFormatMode>AUTO</NumericFormatMode>
+   <PrecisionDigits>2</PrecisionDigits>
+   <NumericSubivisions>0</NumericSubivisions>
+   <ColorBarValuesMode>DATA</ColorBarValuesMode>
+   <ShowTickMarksSelected>false</ShowTickMarksSelected>
+</PaletteColorMapping>
+]]></Value>
+      </MD>
+   </MetaData>
+   <Data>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</Data>
+</DataArray>
+</GIFTI>
