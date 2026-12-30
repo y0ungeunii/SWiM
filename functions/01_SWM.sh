@@ -15,12 +15,13 @@
 #   Subject-specific SWM surfaces (.surf.gii)
 #
 # Usage:
-#   bash swm.sh \
-#       --recon-dir /path/to/freesurfer(fastSurfer) \
+#   bash 01_SWM.sh \
+#       --recon_dir /path/to/freesurfer(fastSurfer) \
 #       --sub sub-001 \
 #       --ses ses-01 (optional) \
-#       --out /path/to/SWiM \
+#       --out /path/to/SWiM_output \
 #       --depths 1,2,3 (optional, default: 1,2,3)
+#       --threads 4 (optional)
 #
 # ------------------------------------------------------------ #
 
@@ -49,9 +50,9 @@ while [[ $# -gt 0 ]]; do
 
     case "$1" in
 
-        --recon-dir)
+        --recon_dir)
             [[ $# -ge 2 ]] || {
-                echo "[ERROR] --recon-dir requires a value."
+                echo "[ERROR] --recon_dir requires a value."
                 exit 1
             }
             RECON_DIR="$2"
@@ -116,7 +117,7 @@ while [[ $# -gt 0 ]]; do
             echo "SWiM -swm: Generate SWM surfaces"
             echo ""
             echo "Required:"
-            echo "  --recon-dir  FreeSurfer/FastSurfer SUBJECTS_DIR"
+            echo "  --recon_dir  FreeSurfer/FastSurfer SUBJECTS_DIR"
             echo "  --sub        Subject ID"
             echo "  --out        Output directory"
             echo ""
